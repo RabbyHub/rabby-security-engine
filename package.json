@@ -24,10 +24,8 @@
   "devDependencies": {
     "@debank/common": "^0.3.60",
     "@rabby-wallet/rabby-api": "^0.7.27",
-    "@rollup/plugin-typescript": "^8.3.2",
     "@types/jest": "^27.4.0",
     "jest": "27",
-    "rollup": "^2.73.0",
     "ts-jest": "^27.1.2",
     "typescript": "^4.6.4"
   },
