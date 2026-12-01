@@ -30,7 +30,6 @@
     "typescript": "^4.6.4"
   },
   "peerDependencies": {
-    "@debank/common": "*",
     "@rabby-wallet/rabby-api": "*"
   },
   "packageManager": "yarn@1.22.22"
