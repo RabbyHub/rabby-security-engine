@@ -22,8 +22,7 @@
   ],
   "homepage": "https://github.com/RabbyHub/rabby-security-engine#readme",
   "devDependencies": {
-    "@debank/common": "^0.3.60",
-    "@rabby-wallet/rabby-api": "^0.7.27",
+    "@rabby-wallet/rabby-api": "^0.9.70",
     "@types/jest": "^27.4.0",
     "jest": "27",
     "ts-jest": "^27.1.2",
